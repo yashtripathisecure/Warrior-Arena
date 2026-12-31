@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Warrior Arena</title>
+<meta name="claude:search" content="A 3D 1v1 fighting game in a sunlit colosseum with muscular warriors in different outfits. Play against the computer or a friend on one keyboard; the first to win two of three rounds takes the match.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<h1>Warrior Arena</h1>
+<div id="menu">
+<label>Player 1 <select id="f0"></select> <select id="s1"></select></label>
+<label>Player 2 <select id="f1"></select> <select id="s2"></select></label>
+<select id="mode" aria-label="Opponent"><option value="cpu">vs Computer</option><option value="two">2 players</option></select>
+<select id="pl" aria-label="Place"></select>
+<button id="go">Start match</button>
+</div>
+<div id="stage"><canvas id="c"></canvas><div id="hud"><div><i><b id="h0"></b></i><span id="n0"></span></div><strong id="time"></strong><div><i><b id="h1"></b></i><span id="n1"></span></div></div><div id="msg" role="status"></div></div>
+<p id="board"></p>
+<div id="pad"><button data-k="KeyA">Left</button><button data-k="KeyD">Right</button><button data-k="KeyW">Jump</button><button data-k="KeyF">Punch</button><button data-k="KeyG">Kick</button><button data-k="KeyS">Block</button></div>
+<p><b>Player 1:</b> A/D move, W jump, F punch, G kick, S block.<br><b>Player 2:</b> arrow keys move and jump, K punch, L kick, Down block.</p>
+<script src="three.min.js"></script>
+<script src="sounds.js"></script>
+<script src="game.js"></script></body></html>
