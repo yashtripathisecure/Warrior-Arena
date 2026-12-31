@@ -1,5 +1,6 @@
 # Warrior Arena
 
+DISCLAIMER THE GAME IS MADE FOR FUN AND BASED ON MEMES PLEASE PLAY USING YOUR EARPHONES ...
 A 3D one-on-one fighting game that runs in the browser, with a FastAPI backend for match history and a leaderboard.
 
 **Live demo:** https://warrior-arena.onrender.com
